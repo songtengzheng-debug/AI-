@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials.json
+token.json
+
+# Logs and caches
+*.log
+.cache/
+tmp/
+temp/
+
+# Language / runtime leftovers
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated media from local experiments
+output/
+outputs/
+renders/
+*.mp4
+*.mov
+*.wav
+*.mp3
